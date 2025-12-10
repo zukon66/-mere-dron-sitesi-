@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drone AI Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">DRONE AI HUB</div>
+    <nav class="nav-links">
+      <a href="#hero">Ana Sayfa</a>
+      <a href="#models">Modeller</a>
+      <a href="#features">Özellikler</a>
+      <a href="#assistant">Drone Asistanı</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Akıllı destek • Hızlı rehber</p>
+        <h1>Drone tutkunları için akıllı asistan</h1>
+        <p class="subtext">
+          En sevdiğin drone modellerini keşfet, uçuş önerileri al ve n8n tabanlı Drone Asistanı ile sorularını cevaplat.
+        </p>
+        <div class="hero-actions">
+          <button id="cta-button" class="primary-btn">Hemen dene</button>
+          <span class="hint">AI sohbeti için aşağı kaydır</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="radar">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+          <div class="drone-icon">✦</div>
+        </div>
+        <div class="floating-card">
+          <p>Gerçek zamanlı tüyolar</p>
+          <strong>Rüzgar - Hız - Kamera</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" class="section">
+      <div class="section-header">
+        <p class="eyebrow">Popüler Seçimler</p>
+        <h2>Modeller</h2>
+        <p class="section-sub">Kullanım senaryona göre doğru drone'u seç.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-top">
+            <h3>DJI Mini 5 Pro</h3>
+            <p>Ultra hafif, 4K60 HDR kamera, 45 dk uçuş. Seyahat ve içerik üretimi için kusursuz.</p>
+          </div>
+          <div class="badges">
+            <span class="badge level">Seviye: Başlangıç</span>
+            <span class="badge weight">Ağırlık: &lt; 249g</span>
+            <span class="badge time">Uçuş: ~45 dk</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>DJI Air 3</h3>
+            <p>Çift kamera sistemi, gelişmiş engel algılama, güvenli ve dengeli uçuş isteyenler için.</p>
+          </div>
+          <div class="badges">
+            <span class="badge level">Seviye: Orta</span>
+            <span class="badge weight">Ağırlık: ~720g</span>
+            <span class="badge time">Uçuş: ~46 dk</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>DJI Mavic 3 Pro</h3>
+            <p>Üçlü kamera seti, Apple ProRes desteği, sinematik çekimler için profesyonel çözüm.</p>
+          </div>
+          <div class="badges">
+            <span class="badge level">Seviye: İleri</span>
+            <span class="badge weight">Ağırlık: ~958g</span>
+            <span class="badge time">Uçuş: ~43 dk</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Autel EVO Lite+</h3>
+            <p>1” sensör, düşük ışık performansı, yaratıcı çekimler ve gece uçuşları için ideal.</p>
+          </div>
+          <div class="badges">
+            <span class="badge level">Seviye: Orta</span>
+            <span class="badge weight">Ağırlık: ~835g</span>
+            <span class="badge time">Uçuş: ~40 dk</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="section alt">
+      <div class="section-header">
+        <p class="eyebrow">Yardım Alanları</p>
+        <h2>Özellikler</h2>
+        <p class="section-sub">Drone Asistanı, uçuş öncesi ve sonrası planlamada yol gösterir.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Uçuş tavsiyeleri</h3>
+          <p>Rüzgar, sıcaklık ve manevra tüyolarıyla daha dengeli uçuşlar yap.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Drone karşılaştırma</h3>
+          <p>İki modeli yan yana getir, ağırlık ve kamera özelliklerini hızlıca kıyasla.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Yasal sınırlar</h3>
+          <p>Genel kural ve kayıt gereksinimlerini hatırlatır; ayrıntılı bilgi için resmi kaynakları kontrol et.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Hava durumu farkındalığı</h3>
+          <p>Sadece konsept: güvenli aralıklar ve rüzgar limitleri hakkında bilgilendirir.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="assistant" class="section assistant-section">
+      <div class="section-header">
+        <p class="eyebrow">Sohbet</p>
+        <h2>Drone Asistanı (n8n ile güçlendirilmiş)</h2>
+        <p class="section-sub">Drone modelleri, kullanım ipuçları ve genel sorular için AI destekli sohbet.</p>
+      </div>
+
+      <div class="chat-wrapper">
+        <div id="message-area" class="messages" aria-live="polite"></div>
+        <div id="typing" class="typing hidden">
+          <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        </div>
+        <form id="chat-form" class="chat-input" autocomplete="off">
+          <input id="user-input" type="text" name="message" placeholder="Drone hakkında bir soru sor…" required>
+          <button type="submit" class="primary-btn">Gönder</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Bu proje kişisel bir hobi sitesidir. Resmi teknik destek veya hukuki danışmanlık sağlamaz.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
